@@ -1,7 +1,7 @@
 import { Route, Routes } from "react-router";
 import Navbar from "./components/Navbar";
 import Home from "./Pages/Home";
-import NotFound from "./pages/NotFound";
+import NotFound from "./Pages/NotFound";
 import RecipeDetail from "./Pages/RecipeDetail";
 
 function App() {
